@@ -1,5 +1,5 @@
 ﻿{
-    "versao":  "1.0.71",
+    "versao":  "1.0.95",
     "arquivos":  [
                      {
                          "nome":  "classificacao_tributaria.json",
@@ -7,7 +7,7 @@
                      },
                      {
                          "nome":  "classTrib.json",
-                         "hash":  "6EA9386E4A15473A0D34B731200B801325524FB5065738C4AD7B9E85524124E0"
+                         "hash":  "3B178239BFAABBA863E1DE08420410A1B6613748AA190EAEA168A4DFD296AB3C"
                      },
                      {
                          "nome":  "credito_presumido.json",
